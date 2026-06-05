@@ -1,13 +1,13 @@
-import Gabriela from '/src/assets/components/Imagens/Gabriela.jpeg';
-import Macris from '/src/assets/components/Imagens/Macris.jpeg';
-import Rosamaria from '/src/assets/components/Imagens/Rosamaria.jpeg';
-import Julia from '/src/assets/components/Imagens/Julia.jpeg';
-import Neyeme from '/src/assets/components/Imagens/Neyeme.jpeg';
-import Sylla from '/src/assets/components/Imagens/Sylla.jpeg';
-import Antropova from '/src/assets/components/Imagens/Antropova.jpeg';
-import Sarah from '/src/assets/components/Imagens/Sara.jpeg';
-import Eleonora from '/src/assets/components/Imagens/Eleonora.jpeg';
-import Allesia from '/src/assets/components/Imagens/Allesia.jpeg';
+import Gabriela from '/src/components/Imagens/Gabriela.jpeg';
+import Macris from '/src/components/Imagens/Macris.jpeg';
+import Rosamaria from '/src/components/Imagens/Rosamaria.jpeg';
+import Julia from '/src/components/Imagens/Julia.jpeg';
+import Neyeme from '/src/components/Imagens/Neyeme.jpeg';
+import Sylla from '/src/components/Imagens/Sylla.jpeg';
+import Antropova from '/src/components/Imagens/Antropova.jpeg';
+import Sarah from '/src/components/Imagens/Sara.jpeg';
+import Eleonora from '/src/components/Imagens/Eleonora.jpeg';
+import Allesia from '/src/components/Imagens/Allesia.jpeg';
 
 export const DadosDaAPI = [
     {
