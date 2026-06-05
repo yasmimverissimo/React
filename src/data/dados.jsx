@@ -111,7 +111,7 @@ export const DadosDaAPI = [
         posicao:'Centarl',
         altura:'1.92m',
         time:'Imoco Volley Conegliano (Itália)',
-        imagem: Sarah
+        imagem: Sara
     },
 
     {
