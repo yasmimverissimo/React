@@ -1,16 +1,32 @@
-# React + Vite
+# 🏐 Projeto Volêi Feminino - Seleções Brasil & Itália
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este é um projeto desenvolvido em **React** com **Vite** para exibir informações detalhadas sobre grandes jogadoras de vôlei das seleções brasileira e italiana (como Gabi Guimarães, Macris, Antropova e Sylla). 
 
-Currently, two official plugins are available:
+ Funcionalidades
+Listagem Dinâmica:Renderização de cards de jogadoras a partir de uma API simulada (arquivo local de dados).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Filtro de Detalhes: Botão interativo com controle de estado (`useState`) para exibir ou ocultar informações extras das atletas (como idade, cidade natal, técnico e clube).
 
-## React Compiler
+ Tecnologias Utilizadas
+* [React.js](https://react.dev) - Biblioteca JavaScript para construção de interfaces.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* [Vite](https://vite.dev) - Ferramenta de build ultra-rápida para o ecossistema frontend.
 
-## Expanding the ESLint configuration
+* [Styled Components](https://styled-components.com) - Para estilização baseada em componentes (CSS-in-JS).
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+[JavaScript (ES6+)](https://mozilla.org) - Lógica de programação e manipulação de arrays.
+
+📁 Estrutura de Pastas Principais
+
+src/
+├── assets/
+│   └── pages/
+│       ├── home/
+│       │   └── index.jsx
+│       └── login/
+│           └── index.jsx
+├── App.jsx
+├── app.css
+└── main.jsx            
+```
+
