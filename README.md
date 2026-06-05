@@ -18,18 +18,22 @@ Filtro de Detalhes: Botão interativo com controle de estado (`useState`) para e
 
 📁 Estrutura de Pastas Principais
 
+
 src/
 ├── assets/
 ├── components/
 │   ├── CardJogadoras/
 │   └── Imagens/
+
 ├── data/
 │   └── dados.jsx
+
 ├── pages/
 │   ├── Home/
 │   │   └── index.jsx
 │   └── login/
 │       └── index.jsx
+
 ├── App.jsx
 ├── app.css
 └── main.jsx          
