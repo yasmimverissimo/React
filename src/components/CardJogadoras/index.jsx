@@ -16,7 +16,7 @@ export const CardJogadoras = ({ data }) => {
             </S.BotaoFiltro>
 
             <S.GridDeCards>
-                {Data.map((jogadoras, index) => (
+                {data.map((jogadoras, index) => (
                     <S.CartaoIndividual key={`${jogadoras.id}_${index}`}>
                         <S.ImagemJogadora src={jogadoras.imagem} alt={jogadoras.nome} />
                         <S.TextoPrincipal>Nome: {jogadoras.nome}</S.TextoPrincipal>
