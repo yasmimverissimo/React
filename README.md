@@ -20,13 +20,21 @@ Filtro de Detalhes: Botão interativo com controle de estado (`useState`) para e
 
 src/
 ├── assets/
+
 │   └── pages/
+
 │       ├── home/
+
 │       │   └── index.jsx
+
 │       └── login/
+
 │           └── index.jsx
+
 ├── App.jsx
+
 ├── app.css
+
 └── main.jsx            
-```
+
 
