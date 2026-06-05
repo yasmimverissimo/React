@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Home } from "./assets/pages/Home";
-import { Login } from "./assets/pages/Login";
+import { Home } from "./pages/Home";
+import { Login } from "./pages/Login";
 import './app.css';
 
 function App() {
