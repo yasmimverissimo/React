@@ -5,7 +5,7 @@ import Julia from '/src/components/Imagens/Julia.jpeg';
 import Neyeme from '/src/components/Imagens/Neyeme.jpeg';
 import Sylla from '/src/components/Imagens/Sylla.jpeg';
 import Antropova from '/src/components/Imagens/Antropova.jpeg';
-import Sarah from '/src/components/Imagens/Sara.jpeg';
+import Sara from '/src/components/Imagens/Sara.jpeg';
 import Eleonora from '/src/components/Imagens/Eleonora.jpeg';
 import Allesia from '/src/components/Imagens/Allesia.jpeg';
 
